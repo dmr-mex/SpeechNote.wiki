@@ -12,7 +12,7 @@ Se compone de:
 * un sistema de plugins "events" para transmitir y procesar eventos entre los cuadros y el programa.
 * un sistema común de abstracción de cuadros que provee a cada cuadro con habilidades para el sistema "events", y datos para el sistema "render".
 * un sistema de plugins "ext" que reciben contenidos de eventos externos al programa y los incluyen en la presentación.
-* un sistema "play" de reproducción de presentaciones con controles de velocidad (y aceleración).
+* un sistema "play" de reproducción de presentaciones con controles de velocidad.
 * un sistema "net" de comunicación con otras instancias/servidores remotos para transmisión de eventos.
 * un sistema "robot" para relacionar los datos/código/imágenes del programa y aprender a reconocer/clasificar/almacenar en el sistema "bd".
 * un sistema "bd" para almacenar datos de búsqueda.
