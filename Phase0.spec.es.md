@@ -14,6 +14,6 @@ Se compone de:
 * un sistema de plugins "ext" que reciben contenidos de eventos externos al programa y los incluyen en la presentación.
 * un sistema "play" de reproducción de presentaciones con controles de velocidad.
 * un sistema "net" de comunicación con otras instancias/servidores remotos para transmisión de eventos.
-* un sistema "robot" para relacionar los datos/código/imágenes del programa y aprender a reconocer/clasificar/almacenar en el sistema "bd".
+* un sistema "detect" para relacionar los datos/código/imágenes del programa y aprender a reconocer/clasificar/almacenar en el sistema "bd".
 * un sistema "bd" para almacenar datos de búsqueda.
 * un sistema de plugins "search" para búsqueda web, imágenes, búsqueda en fuentes de datos locales (archivos, textos), el sistema "net", el sistema "bd" y el sistema "ext".
