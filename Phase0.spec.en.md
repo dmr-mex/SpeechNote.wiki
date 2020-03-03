@@ -12,7 +12,7 @@ a system of plugins "FX" to create effects of transformation of pictures (images
 a system of plugins "events" to transmit and process events between the frames and the program.
 a common frame abstraction system that provides each frame with skills for the "events" system, and data for the "render" system.
 a system of plugins "ext" that receive content from events outside the program and include them in the presentation.
-a "play" system for playing presentations with speed controls (and acceleration).
+a "play" system for playing presentations with speed controls.
 a "net" system of communication with other remote instances / servers for event transmission.
 a "robot" system to relate the data / code / images of the program and learn to recognize / classify / store in the "bd" system.
 a "bd" system to store search data.
